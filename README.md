@@ -1,1 +1,1 @@
-# ai-detail-page-platform-v9
+# ai-detail-page-platform-v7
